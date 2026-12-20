@@ -10,6 +10,8 @@
 
 <h1 align="center">Hey there 👋</h1>
 
+<h3 align="center">Software Developer | ERP &amp; Backend</h3>
+
 ###
 
 <h3 align="left">👩‍💻  About Me</h3>
