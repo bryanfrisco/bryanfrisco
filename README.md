@@ -44,8 +44,7 @@ I develop custom Odoo 17 modules for the company ERP, through the full cycle fro
 | [Smart Parking](https://github.com/bryanfrisco/smart-parking-management) | IoT prototype: simulated ESP32 sensors, live slot map and barrier control, with automated tests | Python, FastAPI, MQTT/TLS, SQLite, Wokwi |
 | [ASPIRE Stargate website](https://github.com/bryanfrisco/aspire) · [live](https://aspire-rouge-one.vercel.app) | Bilingual (ID/EN) corporate website | Astro |
 | [Mining Operations](https://github.com/bryanfrisco/odoo-mining-operations) | Odoo module for mining sites, heavy equipment and daily production | Odoo 17, Python, Docker |
-| [Gladiol](https://github.com/bryanfrisco/gladiol) | Company website | Vite, HTML |
-| [Langkah Berdaya](https://github.com/bryanfrisco/Langkah-Berdaya-Web) | Static website | HTML, CSS, JavaScript |
+| [Langkah Berdaya](https://github.com/bryanfrisco/Langkah-Berdaya-Web) | Bilingual landing page for a community empowerment NGO | HTML, CSS, JavaScript |
 | CITE Assets <sub>private</sub> | IT asset management for the Corporate IT team, on Android and web, with signed digital handover documents and an audit trail | React Native (Expo), TypeScript, Supabase |
 | Intern Attendance <sub>private</sub> | Installable web app with GPS geofencing and monthly timesheet export | Next.js, TypeScript, Supabase |
 | Smoking and Vape Detection <sub>private, team project</sub> | Object detection with a browser control panel and alerting | Python, YOLO |
