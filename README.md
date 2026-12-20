@@ -160,7 +160,7 @@ I develop custom Odoo 17 modules for the company ERP, through the full cycle fro
 <div align="center">
   <!-- Portfolio: CV, email and WhatsApp are available there after a quick bot check -->
   <a href="https://bryanfrisco.github.io/#contact" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio%20%26%20CV-bryanfrisco.github.io-714B67?style=for-the-badge" height="33" alt="Portfolio and CV" />
+    <img src="https://img.shields.io/badge/Portfolio%20%26%20CV-bryanfrisco.github.io-B6FF45?style=for-the-badge&labelColor=0A0A0A" height="33" alt="Portfolio and CV" />
   </a>
 
   <!-- Instagram -->
