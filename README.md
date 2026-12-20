@@ -12,6 +12,8 @@
 
 <h3 align="center">Software Developer | ERP &amp; Backend</h3>
 
+<p align="center"><a href="https://bryanfrisco.github.io">bryanfrisco.github.io</a></p>
+
 ###
 
 <h3 align="left">👩‍💻  About Me</h3>
@@ -156,14 +158,9 @@ I develop custom Odoo 17 modules for the company ERP, through the full cycle fro
 ###
 
 <div align="center">
-  <!-- Gmail -->
-  <a href="mailto:bryanfrisco24@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="136" height="33" alt="gmail logo" />
-  </a>
-
-  <!-- WhatsApp -->
-  <a href="https://wa.me/6285158903321" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="136" height="33" alt="whatsapp logo" />
+  <!-- Portfolio: CV, email and WhatsApp are available there after a quick bot check -->
+  <a href="https://bryanfrisco.github.io/#contact" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio%20%26%20CV-bryanfrisco.github.io-714B67?style=for-the-badge" height="33" alt="Portfolio and CV" />
   </a>
 
   <!-- Instagram -->
