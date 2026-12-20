@@ -16,7 +16,56 @@
 
 ###
 
-<p align="left">Hi! I'm Bryan Frisco Peraira, an Undergraduate Information Technology student with a strong interest in software development and system design.<br><br>I enjoy building applications, exploring new technologies, and continuously improving my problem-solving skills. My main focus areas include backend development, web technologies, and system integration. I’m passionate about writing clean, efficient code and turning ideas into functional digital solutions.</p>
+<p align="left">Hi! I'm Bryan Frisco Peraira, an Informatics Engineering student at Universitas Esa Unggul and an IT intern in the Corporate IT (CITE) department of PT Stargate Pasific Resources, Jakarta.<br><br>I build business software: ERP modules in Odoo, web and mobile apps, and the integrations between them.</p>
+
+###
+
+<h3 align="left">💼 Experience</h3>
+
+**IT Intern, Corporate IT · PT Stargate Pasific Resources (ASPIRE Stargate)**<br>
+*February 2026 – present*
+
+I develop custom Odoo 17 modules for the company ERP, through the full cycle from requirements and pull request to staging, user testing and production.
+
+- **IT helpdesk.** Built the Corporate IT helpdesk without relying on Odoo Helpdesk Enterprise. It has an employee portal, an approval chain from department to IT team to the head of Corporate IT, multiple approvers, SLA targets per priority, an overview dashboard and a PDF user guide, covered by 181 automated tests. Running in production since December 2026.
+- **Finance and invoicing.** Ore sales invoices with their own CIF price formulas, demurrage and despatch invoices with printed layouts, manual exchange rates for USD bills and payments, budget checks on vendor bills, invoice exchange validation, and a WBS column in the General Ledger.
+- **Procurement.** Outstanding purchase order dashboard, purchase request import template, reconciliation of purchase requests against goods received, and purchasing limits for head office procurement.
+- **Maintenance.** Breakdown KPIs, a Maintenance Overview dashboard with interactive charts, multi-product selection and automatic part number filling.
+- **Integration.** Connecting ERP modules to the company's employee super app, starting with the helpdesk.
+
+<sub>This work lives in private company repositories, so no source code is published here.</sub>
+
+###
+
+<h3 align="left">🚀 Projects</h3>
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Smart Parking](https://github.com/bryanfrisco/smart-parking-management) | IoT prototype: simulated ESP32 sensors, live slot map and barrier control, with automated tests | Python, FastAPI, MQTT/TLS, SQLite, Wokwi |
+| [ASPIRE Stargate website](https://github.com/bryanfrisco/aspire) · [live](https://aspire-rouge-one.vercel.app) | Bilingual (ID/EN) corporate website | Astro |
+| [Mining Operations](https://github.com/bryanfrisco/odoo-mining-operations) | Odoo module for mining sites, heavy equipment and daily production | Odoo 17, Python, Docker |
+| [Gladiol](https://github.com/bryanfrisco/gladiol) | Company website | Vite, HTML |
+| [Langkah Berdaya](https://github.com/bryanfrisco/Langkah-Berdaya-Web) | Static website | HTML, CSS, JavaScript |
+| CITE Assets <sub>private</sub> | IT asset management for the Corporate IT team, on Android and web, with signed digital handover documents and an audit trail | React Native (Expo), TypeScript, Supabase |
+| Intern Attendance <sub>private</sub> | Installable web app with GPS geofencing and monthly timesheet export | Next.js, TypeScript, Supabase |
+| Smoking and Vape Detection <sub>private, team project</sub> | Object detection with a browser control panel and alerting | Python, YOLO |
+
+###
+
+<h3 align="left">🏅 Certificates and activities</h3>
+
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="certificates/internship-stargate-2026.jpg"><img src="certificates/internship-stargate-2026.jpg" alt="Internship certificate of competency" /></a></td>
+    <td width="33%" align="center"><a href="certificates/ai-workshop-committee-2023.jpg"><img src="certificates/ai-workshop-committee-2023.jpg" alt="AI workshop committee certificate" /></a></td>
+    <td width="33%" align="center"><a href="certificates/leadership-training-2024.jpg"><img src="certificates/leadership-training-2024.jpg" alt="Leadership Training Program certificate" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Certificate of Competency</b><br>Internship, PT Stargate Pasific Resources (2026)</sub></td>
+    <td align="center"><sub><b>Committee member</b><br>Workshop <i>The Challenges of AI Towards Society 5.0 Era</i> (2023)</sub></td>
+    <td align="center"><sub><b>Participant</b><br>Leadership Training Program, Faculty of Computer Science (2024)</sub></td>
+  </tr>
+</table>
 
 ###
 
@@ -56,6 +105,20 @@
   <img src="https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white&style=for-the-badge" height="30" alt="vercel logo"  />
   <img width="12" />
   <img src="https://img.shields.io/badge/Visual Studio Code-007ACC?logo=visualstudiocode&logoColor=white&style=for-the-badge" height="30" alt="vscode logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/Odoo-714B67?logo=odoo&logoColor=white&style=for-the-badge" height="30" alt="odoo logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=for-the-badge" height="30" alt="postgresql logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge" height="30" alt="typescript logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white&style=for-the-badge" height="30" alt="nextjs logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white&style=for-the-badge" height="30" alt="fastapi logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=black&style=for-the-badge" height="30" alt="supabase logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white&style=for-the-badge" height="30" alt="astro logo"  />
 </div>
 
 ###
